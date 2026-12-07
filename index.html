@@ -9,12 +9,37 @@
 </head>
 
 <body>
-  <a-scene background="color: #A61730" fog="type: exponential; color: #A61730; density: 0.2">
-    <!-- Cube de 1 m de côté posé sur le sol (y = 0.5, la moitié de sa hauteur) et éloigné de 4 mètres de la caméra -->
-    <a-box width="1" height="1" depth="1" position="0 0.5 -4" color="pink"></a-box>
-    <!-- Sol : 60 m × 60 m, tourné de -90° autour de x pour que sa face visible regarde vers le haut -->
-    <a-plane position="0 0 -15" rotation="-90 0 0" width="60" height="60" color="#62003A"></a-plane>
+  <a-scene background="color: #761324" fog="type: exponential; color: #761324; density: 0.2">
+
+    <a-assets timeout="10000">
+      <a-asset-item id="table-glb" src="models/Table.glb"></a-asset-item>
+      <a-asset-item id="chaise-glb" src="models/chaise.glb"></a-asset-item>
+      <a-asset-item id="chandelier-glb" src="models/chandelier.glb"></a-asset-item>
+      <a-asset-item id="lustre-glb" src="models/lustre.glb"></a-asset-item>
+
+    </a-assets>
+
+
+    <a-entity position="0 0 -5">
+      <a-gltf-model src="#table-glb" scale="1 1 1"></a-gltf-model>
+    </a-entity>
+
+    <a-entity position="3  0 -5">
+      <a-gltf-model src="#chaise-glb" scale="1 1 1"></a-gltf-model>
+    </a-entity>
+
+    <a-entity position="0  1.450 -5">
+      <a-gltf-model src="#chandelier-glb" scale="1 1 1"></a-gltf-model>
+    </a-entity>
+
+    <a-entity position="0  2.5 -5">
+      <a-gltf-model src="#lustre-glb" scale="2 2 2"></a-gltf-model>
+    </a-entity>
+
+    <a-plane position="0 -0.05 -15" rotation="-90 0 0" width="60" height="60" color="#1B0000"></a-plane>
+
   </a-scene>
+
 </body>
 
 </html>

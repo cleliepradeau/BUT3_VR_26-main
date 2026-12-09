@@ -16,6 +16,7 @@
       <a-asset-item id="chaise-glb" src="models/chaise.glb"></a-asset-item>
       <a-asset-item id="chandelier-glb" src="models/chandelier.glb"></a-asset-item>
       <a-asset-item id="lustre-glb" src="models/lustre.glb"></a-asset-item>
+      <a-asset-item id="colonne-glb" src="models/colonne.glb"></a-asset-item>
 
     </a-assets>
 
@@ -33,7 +34,15 @@
     </a-entity>
 
     <a-entity position="0  2.5 -5">
-      <a-gltf-model src="#lustre-glb" scale="2 2 2"></a-gltf-model>
+      <a-gltf-model src="#lustre-glb" scale="2.4 2.4 2.4"></a-gltf-model>
+    </a-entity>
+
+    <a-entity position="-3.200  3.2 -6.5">
+      <a-gltf-model src="#colonne-glb" scale="1.5 1.5 1.5"></a-gltf-model>
+    </a-entity>
+
+    <a-entity position="3.200  3.2 -6.5">
+      <a-gltf-model src="#colonne-glb" scale="1.5 1.5 1.5"></a-gltf-model>
     </a-entity>
 
     <a-plane position="0 -0.05 -15" rotation="-90 0 0" width="60" height="60" color="#1B0000"></a-plane>

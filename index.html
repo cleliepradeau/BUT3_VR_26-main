@@ -9,31 +9,28 @@
 </head>
 
 <body>
-  <a-scene background="color: #761324" fog="type: exponential; color: #761324; density: 0.2">
+  <a-scene background="color: #600820" fog="type: exponential; color: #600820; density: 0.2">
 
     <a-assets timeout="10000">
       <a-asset-item id="Table-glb" src="models/Table.glb"></a-asset-item>
-      <a-asset-item id="chaise-glb" src="models/chaise.glb"></a-asset-item>
-      <a-asset-item id="chandelier-glb" src="models/chandelier.glb"></a-asset-item>
+
+      <a-asset-item id="chandelier-glb" src="models/chandelier_eteint.glb"></a-asset-item>
       <a-asset-item id="lustre-glb" src="models/lustre.glb"></a-asset-item>
       <a-asset-item id="colonne-glb" src="models/colonne.glb"></a-asset-item>
+      <a-asset-item id="chaise2-glb" src="models/chaise2.glb"></a-asset-item>
 
     </a-assets>
 
 
-    <a-entity position="0 0 -5">
+    <a-entity position="0 0 -4">
       <a-gltf-model src="#Table-glb" scale="1 1 1"></a-gltf-model>
     </a-entity>
 
-    <a-entity position="2.3 0 -5" rotation="0 -90 0" scale="0.04 0.04 0.04">
-      <a-gltf-model src="#chaise-glb" position="-341 0 202"></a-gltf-model>
-    </a-entity>
-
-    <a-entity position="0  1.450 -5">
+    <a-entity position="0  1.450 -4">
       <a-gltf-model src="#chandelier-glb" scale="1 1 1"></a-gltf-model>
     </a-entity>
 
-    <a-entity position="0  2.5 -5">
+    <a-entity position="0  2.5 -4">
       <a-gltf-model src="#lustre-glb" scale="2.4 2.4 2.4"></a-gltf-model>
     </a-entity>
 
@@ -45,7 +42,23 @@
       <a-gltf-model src="#colonne-glb" scale="1.5 1.5 1.5"></a-gltf-model>
     </a-entity>
 
-    <a-plane position="0 -0.05 -15" rotation="-90 0 0" width="60" height="60" color="#20000C"></a-plane>
+    <a-entity position="-1 0 -5">
+      <a-gltf-model src="#chaise2-glb" scale="1.5 1.5 1.5"></a-gltf-model>
+    </a-entity>
+
+    <a-entity position="1 0 -5">
+      <a-gltf-model src="#chaise2-glb" scale="1.5 1.5 1.5"></a-gltf-model>
+    </a-entity>
+
+    <a-entity position="2.3 0 -4" rotation="0 -90 0">
+      <a-gltf-model src="#chaise2-glb" scale="1.5 1.5 1.5"></a-gltf-model>
+    </a-entity>
+
+    <a-entity position="-2.3 0 -4" rotation="0 90 0">
+      <a-gltf-model src="#chaise2-glb" scale="1.5 1.5 1.5"></a-gltf-model>
+    </a-entity>
+
+    <a-plane position="0 -0.05 -15" rotation="-90 0 0" width="60" height="60" color="#140008"></a-plane>
 
   </a-scene>
 
